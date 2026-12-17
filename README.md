@@ -70,9 +70,9 @@
 
 <!-- CATALOG:START -->
 
-349 个技能 · 10 个分类
+350 个技能 · 10 个分类
 
-定义已审阅：349 · 已有运行复现记录：1。具体范围见各条目记录。
+定义已审阅：350 · 已有运行复现记录：1。具体范围见各条目记录。
 
 | 来源项目 | 已收录 | 维护者 | 许可证 |
 |---|---|---|---|
@@ -102,6 +102,7 @@
 | [vllm-ascend-workspace](https://github.com/wangxiaoteng888/vllm-ascend-workspace) | 2 | wangxiaoteng888 (contributed skills); Qi Mao and workspace contributors | MIT; bundled smem: GPL-2.0-or-later (see package NOTICE) |
 | [awesome-agent-skills](https://github.com/zhaochuang001/awesome-agent-skills) | 1 | zhaochuang (zhaochuang001) | MIT |
 | [runtime-guard-docs](https://github.com/djh95/runtime-guard-docs) | 4 | djh95 | Not declared in the pinned repository root |
+| [ascend-950-acceptance](https://github.com/GDzhu01/awesome-mindie-skills) | 1 | GDzhu01 | CC0-1.0 |
 
 - [环境与依赖](#environment)
 - [模型接入与转换](#model-integration)
@@ -120,6 +121,8 @@
 
 检查驱动、CANN、框架配套、容器和设备环境。
 
+- [ascend-950-acceptance](https://github.com/GDzhu01/awesome-mindie-skills/blob/018357e288ae79a7210b97ca95ddc95c6d8fdb69/skills/ascend-950-acceptance/SKILL.md) — 离线核对昇腾 950 超节点 Turbo 模式切换、降 bin 与 950DT 逐卡功耗压测记录，区分不达标和证据缺失。
+  `Ascend 950` `SuperPoD` `Turbo` `950DT` `Power` `离线分析` `流程编排` · [条目](catalog/skills/ascend-950-acceptance.yaml)
 - [ascendc-env-check](https://gitcode.com/cann/cannbot-skills/blob/5891c39619a56716b6f73a335ed7709560bb2da8/ops/ascendc-env-check/SKILL.md) — 检查 NPU 设备、CANN 配置、工具链依赖和实际架构。
   `CANNBot` `Ascend C` `Implementation and migration` `执行需 NPU` · [条目](catalog/skills/ascendc-env-check.yaml)
 - [blue-server-provisioning](https://github.com/xuchi-0808/blue-server-toolkit/blob/5707a86922713f830f1f5fea2bedbb0a0a1cdc3a/skills/blue-server-provisioning/SKILL.md) — 全新昇腾服务器与容器初始化：裸机 HDK 驱动与固件安装（HwHiAiUser、先驱动后固件）、start-docker-A2/A3/A5.sh 建容器、镜像 ID 纪律。
