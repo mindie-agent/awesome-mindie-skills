@@ -1,0 +1,23 @@
+{
+  "kind": "power",
+  "expected": {
+    "card0": 950,
+    "card1": 950
+  },
+  "observed": {
+    "card0": {
+      "value": [
+        930,
+        961
+      ],
+      "healthy": true
+    },
+    "card1": {
+      "value": [
+        949.9
+      ],
+      "healthy": true
+    }
+  },
+  "completed": true
+}
