@@ -1,0 +1,18 @@
+{
+  "kind": "turbo",
+  "expected": {
+    "npu0": "TurboAffinityEP128",
+    "sfu0": "TurboAffinityEP128"
+  },
+  "observed": {
+    "npu0": {
+      "value": "TurboAffinityEP128",
+      "healthy": true
+    },
+    "sfu0": {
+      "value": "TurboAffinityEP64",
+      "healthy": true
+    }
+  },
+  "completed": true
+}

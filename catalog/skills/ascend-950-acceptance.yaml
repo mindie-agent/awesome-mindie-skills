@@ -1,0 +1,25 @@
+id: ascend-950-acceptance
+category: environment
+summary:
+  zh: 离线核对昇腾 950 超节点 Turbo 模式切换、降 bin 与 950DT 逐卡功耗压测记录，区分不达标和证据缺失。
+  en: Review Ascend 950 Turbo mode changes, bin downgrades and 950DT per-card power
+    stress records offline. Separate failed checks from missing evidence.
+tags:
+- Ascend 950
+- SuperPoD
+- Turbo
+- 950DT
+- Power
+execution: offline
+role: workflow
+source:
+  project: ascend-950-acceptance
+  path: skills/ascend-950-acceptance/SKILL.md
+  sha256: 9011fa03a1d2dfdd98b2bd475c8b88532d54597887ce7e65eac9eaea64e87c11
+review:
+  status: definition-reviewed
+  date: '2026-12-17'
+  evidence: evidence/ascend-950-acceptance-definition-review-2026-12-17.md
+validation:
+  status: not-recorded
+  cases: []

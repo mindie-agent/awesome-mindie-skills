@@ -70,9 +70,9 @@ Each entry's metadata links to its review scope, reproduction cases, and evidenc
 
 <!-- CATALOG:START -->
 
-349 skills · 10 categories
+350 skills · 10 categories
 
-Definitions reviewed: 349 · Entries with execution reproductions: 1. See each entry's metadata for scope.
+Definitions reviewed: 350 · Entries with execution reproductions: 1. See each entry's metadata for scope.
 
 | Upstream Source | Listed | Maintainer | License |
 |---|---|---|---|
@@ -102,6 +102,7 @@ Definitions reviewed: 349 · Entries with execution reproductions: 1. See each e
 | [vllm-ascend-workspace](https://github.com/wangxiaoteng888/vllm-ascend-workspace) | 2 | wangxiaoteng888 (contributed skills); Qi Mao and workspace contributors | MIT; bundled smem: GPL-2.0-or-later (see package NOTICE) |
 | [awesome-agent-skills](https://github.com/zhaochuang001/awesome-agent-skills) | 1 | zhaochuang (zhaochuang001) | MIT |
 | [runtime-guard-docs](https://github.com/djh95/runtime-guard-docs) | 4 | djh95 | Not declared in the pinned repository root |
+| [ascend-950-acceptance](https://github.com/GDzhu01/awesome-mindie-skills) | 1 | GDzhu01 | CC0-1.0 |
 
 - [Environment and dependencies](#environment)
 - [Model integration and conversion](#model-integration)
@@ -120,6 +121,8 @@ Definitions reviewed: 349 · Entries with execution reproductions: 1. See each e
 
 Check drivers, CANN, framework compatibility, containers, and devices.
 
+- [ascend-950-acceptance](https://github.com/GDzhu01/awesome-mindie-skills/blob/018357e288ae79a7210b97ca95ddc95c6d8fdb69/skills/ascend-950-acceptance/SKILL.md) — Review Ascend 950 Turbo mode changes, bin downgrades and 950DT per-card power stress records offline. Separate failed checks from missing evidence.
+  `Ascend 950` `SuperPoD` `Turbo` `950DT` `Power` `Offline analysis` `Workflow` · [Metadata](catalog/skills/ascend-950-acceptance.yaml)
 - [ascendc-env-check](https://gitcode.com/cann/cannbot-skills/blob/5891c39619a56716b6f73a335ed7709560bb2da8/ops/ascendc-env-check/SKILL.md) — Inspect NPU devices, CANN configuration, toolchain dependencies, and the detected architecture.
   `CANNBot` `Ascend C` `Implementation and migration` `NPU execution` · [Metadata](catalog/skills/ascendc-env-check.yaml)
 - [blue-server-provisioning](https://github.com/xuchi-0808/blue-server-toolkit/blob/5707a86922713f830f1f5fea2bedbb0a0a1cdc3a/skills/blue-server-provisioning/SKILL.md) — Bring up fresh Ascend servers and containers — bare-metal HDK driver and firmware installation (HwHiAiUser, driver before firmware), container creation with start-docker-A2/A3/A5.sh, and image-ID discipline.

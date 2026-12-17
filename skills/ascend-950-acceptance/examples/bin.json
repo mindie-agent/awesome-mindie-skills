@@ -1,0 +1,14 @@
+{
+  "kind": "bin",
+  "expected": {
+    "slot0": "specB",
+    "slot1": "specB"
+  },
+  "observed": {
+    "slot0": {
+      "value": "specB",
+      "healthy": true
+    }
+  },
+  "completed": true
+}

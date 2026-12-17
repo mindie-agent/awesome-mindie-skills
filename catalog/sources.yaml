@@ -133,3 +133,8 @@ sources:
     revision: 45bc2603f48f883a448ed7c2bbeed38f9a2398e1
     license: Not declared in the pinned repository root
     maintainer: djh95
+  ascend-950-acceptance:
+    repository: https://github.com/GDzhu01/awesome-mindie-skills
+    revision: 018357e288ae79a7210b97ca95ddc95c6d8fdb69
+    license: CC0-1.0
+    maintainer: GDzhu01
